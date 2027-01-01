@@ -12,6 +12,7 @@ services:
 
   mongo:
     image: mongo:4.4
+    read_only: true
     user: mongodb
     expose:
       - 27017
